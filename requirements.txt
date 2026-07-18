@@ -1,0 +1,14 @@
+Required Skills:
+
+Python
+Machine Learning
+Data Analysis
+Pandas
+NumPy
+SQL
+Scikit-learn
+Statistics
+Data Visualization
+Excel
+Power BI
+Git
